@@ -1,0 +1,30 @@
+ body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      background: linear-gradient(135deg, #4facfe, #00f2fe);
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    .clock {
+      background: rgba(255, 255, 255, 0.15);
+      padding: 40px 60px;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      text-align: center;
+    }
+
+    .time {
+      font-size: 4rem;
+      font-weight: bold;
+      color: #fff;
+      letter-spacing: 4px;
+    }
+
+    .date {
+      font-size: 1.2rem;
+      margin-top: 10px;
+      color: #f0f0f0;
+    }
